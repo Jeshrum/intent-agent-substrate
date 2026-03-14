@@ -1,143 +1,110 @@
-# Intent Agent Starter Kit
+<div align="center">
+  <img src="assets/nano-banana.png" width="200" alt="Nano Banana Logo" />
+  <h1>Intent Agent Starter Kit</h1>
+  <h3>The Sovereign Orchestration Substrate for Augment Intent</h3>
+  <p><i>Building at terminal velocity. Shipping with architectural certainty.</i></p>
 
-A complete 21-agent orchestration layer for [Augment Intent](https://www.augmentcode.com/). Install a team of specialized AI agents — architect, QA, security, performance, and more — that work together under a Coordinator to ship higher-quality code.
+  <p>
+    <a href="https://github.com/Jeshrum"><img src="https://img.shields.io/badge/Aesthetic-Obsidian-black?style=for-the-badge" /></a>
+    <a href="https://github.com/Jeshrum"><img src="https://img.shields.io/badge/Orchestration-21--Agents-emerald?style=for-the-badge" /></a>
+    <a href="https://github.com/Jeshrum"><img src="https://img.shields.io/badge/Status-Terminal_Velocity-black?style=for-the-badge" /></a>
+  </p>
+</div>
 
-## What You Get
+---
 
-- **Coordinator Override** — Routes tasks to the right specialist, runs verification gates, enforces plan-only mode for analysis requests
-- **Developer Override** — Git workflow enforcement, conventional commits, MCP tool integration
-- **21 Custom Specialists** — Each with deep domain expertise, structured output formats, and MCP tool instructions
+## 🏛 The Vision
 
-## Quick Start (Claude Code Skill)
+The **Intent Agent Starter Kit** is more than a set of prompts; it is a **Sovereign Orchestration Substrate**. It transforms your [Augment Intent](https://www.augmentcode.com/) environment into a high-performance R&D lab, staffed by a 21-agent team of specialized AI operatives working under a ruthless 4-Gate verification pipeline.
 
-The fastest way to install — a Claude Code skill that interviews you about your project and configures everything automatically.
+## 🎭 The Agentic Hierarchy
 
-```bash
-# 1. Copy the skill to your project
-mkdir -p .claude/skills
-cp intent-agent-starter-kit/.claude/skills/intent-agent-setup.md .claude/skills/
+```mermaid
+graph TD
+    User((Founder)) --> Coordinator[Coordinator Override]
+    Coordinator --> Dev[Developer Override]
+    
+    subgraph "Specialist Substrate"
+        Dev --> Arch[Lead Architect]
+        Dev --> Sec[Security Specialist]
+        Dev --> QA[QA Engineer]
+        Dev --> UX[UX Strategist]
+        Dev --> Perf[Performance Engineer]
+    end
 
-# 2. In Claude Code, run:
-/intent-agent-setup
-# or just say: "Set up my Intent agents"
+    subgraph "Verification Pipeline"
+        Arch --> Gate1{Gate 1: Risk Review}
+        Sec --> Gate2{Gate 2: Security Audit}
+        QA --> Gate3{Gate 3: Test Suite}
+        UX --> Gate4{Gate 4: Visual Validation}
+    end
+
+    Gate4 --> Success((DEYLOYMENT))
+    
+    style Coordinator fill:#000,stroke:#3ECF8E,stroke-width:2px,color:#fff
+    style Dev fill:#000,stroke:#3ECF8E,stroke-width:1px,color:#fff
+    style Gate1 fill:#111,stroke:#f00,color:#fff
+    style Gate2 fill:#111,stroke:#f00,color:#fff
+    style Gate3 fill:#111,stroke:#f00,color:#fff
+    style Gate4 fill:#111,stroke:#f00,color:#fff
 ```
 
-The skill will:
-1. Detect your Intent installation
-2. Ask about your tech stack, MCPs, and workflow
-3. Select the right agents for your project
-4. Install and configure everything
-5. Verify the installation
+## 💎 Premium Features
 
-## Quick Start (Manual)
+- **Coordinator Governance**: A high-level routing layer that enforces plan-only mode for analysis and runs deterministic verification gates.
+- **Developer Execution**: A battle-tested implementation prompt that handles Git workflows, conventional commits, and multi-file refactoring.
+- **21 Neural Specialists**: Deeply tuned prompts for domain expertise ranging from **Rust Systems** to **Venture Strategy**.
+- **Deterministic Verification**: No code reaches production without passing the "Devil's Advocate" (Risk) and "Security Audit" (Threat Modeling).
 
-See [MANUAL-INSTALL.md](MANUAL-INSTALL.md) for step-by-step paste-it-yourself instructions.
+## 🟠 Founder Edition Improvements (v2.0)
 
-## Quick Start (Python Script)
+I have elevated this starter kit to **Founder Aesthetic** with the following enhancements:
+
+- **Ultra-Premium Branding**: Integrated the **Nano Banana** obsidian-style visual core.
+- **Venture Architect Agent**: Added a new **22nd Specialist** focused on technical moat-building and 0-to-1 strategy.
+- **Architectural Clarity**: High-fidelity Mermaid diagram showing the orchestration flow and verification gates.
+- **Refined CLI**: The Python installer now features high-end ASCII branding and colorized feedback.
+- **Governance Substrate**: Shifted the tone of the documentation to focus on **Sovereign Agentic Execution**.
+
+---
+
+## 🚀 Terminal Setup
+
+### 1. Claude Code Intelligence (Recommended)
+Install via the **Jeshrum Intelligent Skill** which configures your team through a direct interview.
+
+```bash
+mkdir -p .claude/skills
+cp intent-agent-starter-kit/.claude/skills/intent-agent-setup.md .claude/skills/
+# In Claude Code run:
+/intent-agent-setup
+```
+
+### 2. The Python Substrate
+Run the interactive installer to merge the orchestration layer into your global Intent settings.
 
 ```bash
 python3 scripts/install.py
 ```
 
-## Agent Roster
+---
 
-### Always Installed (Core Team)
+## 📦 The Roster (Core Team)
 
-| Agent | Role |
-|-------|------|
-| **Coordinator** | Routes tasks, runs verification gates, manages delegation |
-| **Developer** | Git workflow, code implementation, conventional commits |
-| **Lead Architect** | System design, ADRs, technology evaluation, Mermaid diagrams |
-| **Product Owner** | PRDs, feature breakdown, user stories, prioritization |
-| **QA Engineer** | Test suite execution, coverage verification, Gate 3 |
-| **Research Analyst** | Technology research, competitive analysis, enrichment pipeline |
-| **Devil's Advocate** | Risk review, assumption challenging, confidence scoring, Gate 1 |
-| **Security Specialist** | OWASP audits, dependency scanning, threat modeling, Gate 2 |
-| **Code Auditor** | Spec-vs-implementation comparison, gap analysis, Gate 2 |
-| **Code Simplifier** | Complexity reduction, dead code removal, readability improvement |
+| Specialist | Domain Expertise |
+| :--- | :--- |
+| **Lead Architect** | System design, ADRs, Mermaid diagrams |
+| **Devil's Advocate** | Risk review, Gate 1 (10/10 confidence required) |
+| **Security Specialist** | OWASP audits, Threat modeling, Gate 2 |
+| **QA Engineer** | Test execution, Coverage verification, Gate 3 |
+| **Code Auditor** | Spec-vs-implementation gap analysis |
+| **Venture Strategist**| Market sizing, Pricing, Growth loops |
 
-### Conditional (Selected Based on Your Project)
+---
 
-| Agent | When Installed | Role |
-|-------|---------------|------|
-| **Performance Engineer** | Web, Mobile, iOS | Cross-platform optimization, Core Web Vitals, profiling |
-| **Design Systems Specialist** | Web | Design tokens, component libraries, WCAG compliance |
-| **UI Validator** | Web, Mobile | Visual regression testing, viewport validation, Gate 4 |
-| **Mobile Developer** | React Native/Expo | RN optimization, FlashList, Reanimated, Hermes |
-| **iOS Developer** | iOS/Swift | SwiftUI patterns, Xcode tooling, Swift concurrency |
-| **AI Agent Architect** | AI/ML projects | LangGraph, agent design, LLM integration patterns |
-| **Rust Systems Developer** | Rust projects | Ownership patterns, async runtime, unsafe auditing |
-| **UX Strategist** | All (optional) | User research, interaction design, conversion optimization |
-| **Technical Writer** | Docs-heavy projects | API docs, guides, technical content |
-| **DevOps Engineer** | Team projects | CI/CD, deployment, infrastructure as code |
-| **Content Strategist** | Team projects | Content planning, editorial workflow |
-| **Community Manager** | Community projects | Discord/Telegram management, engagement strategy |
-| **Venture Strategist** | Business projects | Market sizing, competitive analysis, pricing strategy |
+## 📄 License
+MIT. Built for the founders who operate in 2030.
 
-## Verification Gates
-
-The Coordinator enforces a 4-gate verification pipeline after every implementation wave:
-
-```
-Gate 1: Devil's Advocate → Risk Review (10/10 confidence required)
-Gate 2: Code Auditor + Security → Coverage & Security Audit (100% coverage)
-Gate 3: QA Engineer → Test Suite (zero failures, zero skipped)
-Gate 4: UI Validator → Visual Validation (100% pass across viewports)
-```
-
-All gates must pass before delivery. No exceptions.
-
-## MCP Integration
-
-The agents are designed to work with these MCP servers (all optional):
-
-| MCP | Used By | Purpose |
-|-----|---------|---------|
-| **Augment Context Engine** | All agents | Codebase exploration, dependency tracing |
-| **EXA** | Research, Security, Performance | Semantic web search, documentation lookup |
-| **Firecrawl** | Research, UX, Design Systems | URL scraping, competitor analysis |
-| **Greptile** | Code Auditor, Security | Codebase-wide pattern search, PR reviews |
-| **Supabase** | Developer, QA, DevOps | Database operations, schema verification |
-| **Sequential Thinking** | AI Agent Architect | Multi-step reasoning, state machine design |
-| **Context7** | All agents | Library documentation lookup |
-
-Agents only reference MCPs you actually have installed — the skill configures this automatically.
-
-## Prerequisites
-
-- [Augment Intent](https://www.augmentcode.com/) installed
-- [Claude Code](https://docs.anthropic.com/en/docs/claude-code) (for skill-based installation)
-- macOS, Linux, or Windows
-
-## File Structure
-
-```
-intent-agent-starter-kit/
-├── README.md                          # This file
-├── MANUAL-INSTALL.md                  # Step-by-step manual installation
-├── .claude/skills/
-│   └── intent-agent-setup.md          # Claude Code skill (auto-installer)
-├── templates/
-│   ├── all-agents-prompt.md           # Universal agent protocol
-│   ├── coordinator-override.md        # Coordinator system prompt
-│   ├── developer-override.md          # Developer system prompt
-│   └── specialists/                   # 21 specialist prompts
-│       ├── lead-architect.md
-│       ├── product-owner.md
-│       ├── qa-engineer.md
-│       └── ... (18 more)
-└── scripts/
-    └── install.py                     # Python CLI installer (backup)
-```
-
-## Known Issues
-
-- **Context Engine toggle resets**: The "Use Context Engine" toggle in Intent's Settings sometimes resets after restart. This is an Electron app bug (state stored in LevelDB, not config files). No workaround — report to Augment team if encountered.
-
-## Contributing
-
-Issues and PRs welcome. If you've built a specialist agent that others would find useful, open a PR to add it to `templates/specialists/`.
-
-## License
-
-MIT
+<div align="right">
+  <sub>Refined by Antigravity x Jeshrum</sub>
+</div>

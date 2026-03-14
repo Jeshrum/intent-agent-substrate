@@ -29,6 +29,7 @@ from pathlib import Path
 # Core agents always installed regardless of project type
 CORE_AGENTS = [
     "lead-architect",
+    "venture-architect",
     "product-owner",
     "qa-engineer",
     "research-analyst",
@@ -210,11 +211,22 @@ def prompt_checklist(question: str, items: list[str]) -> list[str]:
 
 def run_interview() -> dict:
     """Conduct the user interview and return the collected answers."""
-    print("\n" + "=" * 60)
-    print("  Intent Agent Starter Kit — Installer")
-    print("=" * 60)
-    print("\nThis will configure Augment Intent with a multi-agent")
-    print("orchestration system tailored to your project.\n")
+    # ANSI Colors
+    G = "\033[32m"
+    B = "\033[34m"
+    BOLD = "\033[1m"
+    NC = "\033[0m"
+
+    print(f"\n{B}{BOLD}")
+    print("    _   __                 ____                             ")
+    print("   / | / /___ _____  ____ / __ )____ _____  ____  ____  ____ _")
+    print("  /  |/ / __ `/ __ \/ __ / __  / __ `/ __ \/ __ `/ __ \/ __ `/")
+    print(" / /|  / /_/ / / / / /_/ / /_/ / /_/ / / / / /_/ / / / / /_/ / ")
+    print(f"/_/ |_/\__,_/_/ /_/\____/_____/\__,_/_/ /_/\__,_/_/ /_/\__,_/  {NC}")
+    print(f"\n          {G}{BOLD}INTENT AGENT ORCHESTRATION SUBSTRATE{NC}")
+    print(f"               {B}--- Founder's Edition ---{NC}\n")
+    print("  This substrate configures Augment Intent with a 21-agent team")
+    print("  and a 4-Gate verification pipeline tailored to your vision.\n")
 
     answers = {
         "tags": set(),
@@ -402,6 +414,7 @@ def _agent_description(slug: str) -> str:
     """Return a one-line description for each agent."""
     descriptions = {
         "lead-architect": "System design, ADRs, technology evaluation, Mermaid diagrams",
+        "venture-architect": "0-to-1 strategy, technical moat building, substrate audit",
         "product-owner": "PRDs, feature breakdown, user stories, prioritization",
         "qa-engineer": "Test suite execution, coverage verification, Gate 3",
         "research-analyst": "Technology research, competitive analysis, enrichment pipeline",
