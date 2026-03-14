@@ -66,6 +66,14 @@ I have elevated this starter kit to **Founder Aesthetic** with the following enh
 - **Refined CLI**: The Python installer now features high-end ASCII branding and colorized feedback.
 - **Governance Substrate**: Shifted the tone of the documentation to focus on **Sovereign Agentic Execution**.
 
+## 📖 Documentation Substrate
+
+Deep dives into the JESH Orchestration philosophy:
+
+- **[The Substrate Manifesto](docs/SUBSTRATE.md)**: JESH's vision for sovereign development.
+- **[Agent Orchestration](docs/AGENT-ORCHESTRATION.md)**: Understanding the 22-agent hierarchy.
+- **[The 4-Gate Pipeline](docs/VERIFICATION-PIPELINE.md)**: Our deterministic security and quality protocols.
+
 ---
 
 ## 🚀 Terminal Setup
