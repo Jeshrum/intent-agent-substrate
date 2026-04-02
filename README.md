@@ -1,6 +1,5 @@
 <div align="center">
-  <img src="assets/nano-banana.png" width="200" alt="Nano Banana Logo" />
-  <h1>Intent Agent Starter Kit</h1>
+ <h1>Intent Agent Starter Kit</h1>
   <h3>The Sovereign Orchestration Substrate for Augment Intent</h3>
   <p><i>Building at terminal velocity. Shipping with architectural certainty.</i></p>
 
