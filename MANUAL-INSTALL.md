@@ -1,6 +1,6 @@
 # Manual Installation Guide
 
-Step-by-step instructions for installing the Intent Agent Starter Kit without Claude Code.
+Step-by-step instructions for installing the Intent Agent Starter Kit by hand, without an AI coding agent.
 
 ## Prerequisites
 
@@ -157,7 +157,7 @@ Each specialist needs a unique ID: `custom-{name}-{timestamp}`
 
 ### Model
 
-Always set to `"claude-code:default"` for all specialists.
+Set this to the model you use. The default value is `"claude-code:default"`; any model Intent supports works.
 
 > **WARNING**: Back up `settings.json` before editing. Invalid JSON will prevent Intent from starting. Use a JSON validator (e.g., `python3 -m json.tool settings.json`) to check your edits before saving.
 

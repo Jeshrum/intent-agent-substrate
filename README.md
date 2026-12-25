@@ -77,13 +77,13 @@ Deep dives into the JESH Orchestration philosophy:
 
 ## 🚀 Terminal Setup
 
-### 1. Claude Code Intelligence (Recommended)
-Install via the **Jeshrum Intelligent Skill** which configures your team through a direct interview.
+### 1. AI Agent Setup (Recommended)
+Install via the **Jeshrum Intelligent Skill** which configures your team through a direct interview. Works with any AI coding agent that reads skill files (Claude Code, ChatGPT/Codex, Cursor or any model of your choice).
 
 ```bash
 mkdir -p .claude/skills
 cp intent-agent-starter-kit/.claude/skills/intent-agent-setup.md .claude/skills/
-# In Claude Code run:
+# In your AI coding agent, run:
 /intent-agent-setup
 ```
 
