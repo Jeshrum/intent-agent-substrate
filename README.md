@@ -1,117 +1,95 @@
 <div align="center">
- <h1>Intent Agent Starter Kit</h1>
-  <h3>The Sovereign Orchestration Substrate for Augment Intent</h3>
-  <p><i>Building at terminal velocity. Shipping with architectural certainty.</i></p>
+  <h1>Intent Agent Starter Kit</h1>
+  <p><b>A ready-made AI software team for your coding agent.</b><br>
+  One coordinator plans the work, 22 specialists do it, and four checks must pass before anything ships.</p>
 
   <p>
-    <a href="https://github.com/Jeshrum"><img src="https://img.shields.io/badge/Aesthetic-Obsidian-black?style=for-the-badge" /></a>
-    <a href="https://github.com/Jeshrum"><img src="https://img.shields.io/badge/Orchestration-21--Agents-emerald?style=for-the-badge" /></a>
-    <a href="https://github.com/Jeshrum"><img src="https://img.shields.io/badge/Status-Terminal_Velocity-black?style=for-the-badge" /></a>
+    <img src="https://img.shields.io/badge/specialists-22-3ECF8E?style=flat-square" />
+    <img src="https://img.shields.io/badge/quality_checks-4-3ECF8E?style=flat-square" />
+    <img src="https://img.shields.io/badge/license-MIT-black?style=flat-square" />
   </p>
 </div>
 
 ---
 
-## 🏛 The Vision
+## What it is
 
-The **Intent Agent Starter Kit** is more than a set of prompts; it is a **Sovereign Orchestration Substrate**. It transforms your [Augment Intent](https://www.augmentcode.com/) environment into a high-performance R&D lab, staffed by a 21-agent team of specialized AI operatives working under a ruthless 4-Gate verification pipeline.
+A set of tested prompts that turn one AI coding agent into a small team. Built for [Augment Intent](https://www.augmentcode.com/), and usable in any agent that reads skill files (Claude Code, ChatGPT/Codex, Cursor or another model).
 
-## 🎭 The Agentic Hierarchy
+- **Coordinator:** reads the task, makes a plan, and sends each part to the right specialist.
+- **Developer:** writes the code, uses Git properly, and keeps commits clean.
+- **22 specialists:** architecture, security, testing, design, performance, mobile, Rust, product, research, writing and more.
+
+## How a task flows
 
 ```mermaid
 graph TD
-    User((Founder)) --> Coordinator[Coordinator Override]
-    Coordinator --> Dev[Developer Override]
-    
-    subgraph "Specialist Substrate"
-        Dev --> Arch[Lead Architect]
-        Dev --> Sec[Security Specialist]
-        Dev --> QA[QA Engineer]
-        Dev --> UX[UX Strategist]
-        Dev --> Perf[Performance Engineer]
-    end
-
-    subgraph "Verification Pipeline"
-        Arch --> Gate1{Gate 1: Risk Review}
-        Sec --> Gate2{Gate 2: Security Audit}
-        QA --> Gate3{Gate 3: Test Suite}
-        UX --> Gate4{Gate 4: Visual Validation}
-    end
-
-    Gate4 --> Success((DEYLOYMENT))
-    
-    style Coordinator fill:#000,stroke:#3ECF8E,stroke-width:2px,color:#fff
-    style Dev fill:#000,stroke:#3ECF8E,stroke-width:1px,color:#fff
-    style Gate1 fill:#111,stroke:#f00,color:#fff
-    style Gate2 fill:#111,stroke:#f00,color:#fff
-    style Gate3 fill:#111,stroke:#f00,color:#fff
-    style Gate4 fill:#111,stroke:#f00,color:#fff
+    You((You)) --> Coordinator[Coordinator: plans]
+    Coordinator --> Dev[Developer: builds]
+    Dev --> Arch[Architect]
+    Dev --> Sec[Security]
+    Dev --> QA[QA]
+    Dev --> UX[UX]
+    Arch --> G1{1. Risk review}
+    Sec --> G2{2. Security audit}
+    QA --> G3{3. Tests}
+    UX --> G4{4. Visual check}
+    G4 --> Ship((Ship))
 ```
 
-## 💎 Premium Features
+## The 4 checks
 
-- **Coordinator Governance**: A high-level routing layer that enforces plan-only mode for analysis and runs deterministic verification gates.
-- **Developer Execution**: A battle-tested implementation prompt that handles Git workflows, conventional commits, and multi-file refactoring.
-- **21 Neural Specialists**: Deeply tuned prompts for domain expertise ranging from **Rust Systems** to **Venture Strategy**.
-- **Deterministic Verification**: No code reaches production without passing the "Devil's Advocate" (Risk) and "Security Audit" (Threat Modeling).
+| Check | What it asks |
+| :--- | :--- |
+| 1. Risk review | What could break? A "devil's advocate" must be confident before work starts. |
+| 2. Security audit | Are there holes an attacker could use? |
+| 3. Tests | Do all tests pass, and is the new code covered? |
+| 4. Visual check | Does the screen look and behave as designed? |
 
-## 🟠 Founder Edition Improvements (v2.0)
+If a check fails, the work goes back to the right specialist to fix.
 
-I have elevated this starter kit to **Founder Aesthetic** with the following enhancements:
+## Setup
 
-- **Ultra-Premium Branding**: Integrated the **Nano Banana** obsidian-style visual core.
-- **Venture Architect Agent**: Added a new **22nd Specialist** focused on technical moat-building and 0-to-1 strategy.
-- **Architectural Clarity**: High-fidelity Mermaid diagram showing the orchestration flow and verification gates.
-- **Refined CLI**: The Python installer now features high-end ASCII branding and colorized feedback.
-- **Governance Substrate**: Shifted the tone of the documentation to focus on **Sovereign Agentic Execution**.
-
-## 📖 Documentation Substrate
-
-Deep dives into the JESH Orchestration philosophy:
-
-- **[The Substrate Manifesto](docs/SUBSTRATE.md)**: JESH's vision for sovereign development.
-- **[Agent Orchestration](docs/AGENT-ORCHESTRATION.md)**: Understanding the 22-agent hierarchy.
-- **[The 4-Gate Pipeline](docs/VERIFICATION-PIPELINE.md)**: Our deterministic security and quality protocols.
-
----
-
-## 🚀 Terminal Setup
-
-### 1. AI Agent Setup (Recommended)
-Install via the **Jeshrum Intelligent Skill** which configures your team through a direct interview. Works with any AI coding agent that reads skill files (Claude Code, ChatGPT/Codex, Cursor or any model of your choice).
+### Option 1: skill file (recommended)
 
 ```bash
 mkdir -p .claude/skills
-cp intent-agent-starter-kit/.claude/skills/intent-agent-setup.md .claude/skills/
-# In your AI coding agent, run:
-/intent-agent-setup
+git clone https://github.com/Jeshrum/intent-agent-substrate
+cp intent-agent-substrate/.claude/skills/intent-agent-setup.md .claude/skills/
 ```
 
-### 2. The Python Substrate
-Run the interactive installer to merge the orchestration layer into your global Intent settings.
+Then run `/intent-agent-setup` in your coding agent. It asks a few questions and sets up your team.
+
+### Option 2: installer
 
 ```bash
 python3 scripts/install.py
 ```
 
----
+Adds the coordinator and specialists to your Augment Intent settings.
 
-## 📦 The Roster (Core Team)
+More detail: [MANUAL-INSTALL.md](MANUAL-INSTALL.md) · [How the agents work together](docs/AGENT-ORCHESTRATION.md) · [The 4 checks](docs/VERIFICATION-PIPELINE.md)
 
-| Specialist | Domain Expertise |
+## Core specialists
+
+| Specialist | Job |
 | :--- | :--- |
-| **Lead Architect** | System design, ADRs, Mermaid diagrams |
-| **Devil's Advocate** | Risk review, Gate 1 (10/10 confidence required) |
-| **Security Specialist** | OWASP audits, Threat modeling, Gate 2 |
-| **QA Engineer** | Test execution, Coverage verification, Gate 3 |
-| **Code Auditor** | Spec-vs-implementation gap analysis |
-| **Venture Strategist**| Market sizing, Pricing, Growth loops |
+| Lead Architect | System design, decision records, diagrams |
+| Devil's Advocate | Risk review (check 1) |
+| Security Specialist | Security audit and threat modelling (check 2) |
+| QA Engineer | Runs tests and checks coverage (check 3) |
+| UI Validator | Visual check (check 4) |
+| Code Auditor | Finds gaps between the spec and the code |
+| Venture Strategist | Market size, pricing, growth |
 
----
+All 22 are in [`templates/specialists`](templates/specialists).
 
-## 📄 License
-MIT. Built for the founders who operate in 2030.
+## What I added (v2)
 
-<div align="right">
-  <sub>Refined by Antigravity x Jeshrum</sub>
-</div>
+- **Venture Architect**, a new specialist for early product strategy
+- Clearer docs and a diagram of the full flow
+- A friendlier installer with coloured output
+
+## License
+
+MIT. Based on the original Intent Agent Starter Kit by Dallion King. See [LICENSE](LICENSE).
